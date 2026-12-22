@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>讯迹 · 新闻证据检索</title><link rel="stylesheet" href="/web/base.css"><link rel="stylesheet" href="/web/news.css">
+<script defer src="/web/base.js"></script><script defer src="/web/news.js"></script></head>
+<body>
+<header><div class="nav wrap">
+<div class="brand"><svg class="logo" viewBox="0 0 40 40" fill="none" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#ff7745"/><path d="M9 13h22M9 20h16M9 27h9" stroke="#182535" stroke-width="3.8" stroke-linecap="round"/><circle cx="29" cy="27" r="3.5" fill="#fff"/></svg>讯迹 <small>科技新闻档案</small></div>
+<div class="actions"><button id="library">资料库 <span id="number"></span></button><a href="/resume/">简历助手 ↗</a><a href="/ops/">云问数 ↗</a></div></div></header>
+<main class="wrap">
+<div class="hero between"><div><div class="kicker">NEWS ARCHIVE　/　01</div><h1>从新闻里，查清一件事。</h1><p id="stats">正在读取本地资料库…</p></div>
+<svg class="signal" viewBox="0 0 300 78" aria-hidden="true"><path d="M0 40H300M0 17H300M0 63H300" stroke="#d9d8d4" stroke-dasharray="3 5"/><path id="bars" stroke="#b8c5ca" stroke-width="3"/><path d="M0 51L31 45 54 53 73 39 97 42 126 12 157 55 186 44 204 48 234 24 264 31 292 8" fill="none" stroke="#e86935" stroke-width="2.5" stroke-linejoin="round"/><circle cx="292" cy="8" r="5" fill="#e86935"/></svg></div>
+<form id="search" class="card stack">
+<div class="query"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+<input id="question" aria-label="新闻问题" required minlength="2" maxlength="240" placeholder="输入问题，回车检索" value="Claude Code 从预览到正式可用经历了哪些发布？">
+<button class="btn" id="ask">检索 <span>↗</span></button></div>
+<div class="between filters">
+<div class="flex"><div class="strategy"><button class="active" type="button" data-method="hybrid">混合 RRF</button><button type="button" data-method="bm25">BM25</button><button type="button" data-method="dense">向量</button></div>
+<select id="source" aria-label="来源"><option value="">全部来源</option></select>
+<label class="date flex">截至 <input type="date" id="until"></label></div>
+<div><label class="check"><input type="checkbox" id="cloud" disabled>模型综合</label><small id="cloudNote"></small></div></div>
+</form>
+<div class="examples flex"><span>试着问</span><button>谁开源了 MCP？</button><button>OpenAI 的联网搜索和深度研究有什么差别？</button><button>上海明天会下雨吗？</button></div>
+<div id="loading" class="card" hidden>正在计算关键词排名与语义相似度…</div>
+<div class="grid" id="results" hidden>
+<section class="stack card"><div class="between"><h2>检索结果</h2><span class="pill" id="answerMode"></span></div>
+<div id="scope"></div><div id="answer"></div><p class="note" id="hint"></p>
+<div class="between rule"><h3>引用资料</h3><button class="link" id="export">导出简报 ↓</button></div>
+<div class="stack" id="evidence"></div></section>
+<aside class="card stack"><div class="between"><h2>检索排名</h2><span class="mono" id="method"></span></div>
+<div class="rank head"><span>资料</span><span>关键词</span><span>向量</span><span>得分</span></div><div id="ranking"></div>
+<details class="note"><summary>怎样读这张表？</summary><p>中间两列是每篇候选片段的两路排名。混合检索把各路的 1 / (20 + 名次) 相加。BM25 和向量模式分别显示关键词得分、余弦相似度。不同策略的分数不能直接比较。</p><p>先按时间和来源过滤，再召回、合并同一文章。候选需通过相关性检查才会进入回答。点开资料可查看命中片段。</p></details>
+<button id="metrics" class="btn light">查看离线评测 →</button></aside>
+</div>
+<footer><span>内置资料为历史发布公告的中文摘要 · 非实时新闻源</span><span>BGE-small-zh　/　BM25　/　LangGraph</span></footer>
+</main>
+<dialog id="catalog"><div class="stack"><div class="between"><h2>本地资料库</h2><button class="close" aria-label="关闭">×</button></div>
+<details id="add"><summary>＋ 录入一篇新闻</summary>
+<form class="stack" id="newDoc"><input name="title" placeholder="标题" maxlength="120" required minlength="2" aria-label="标题"><input name="source" placeholder="发布机构" aria-label="发布机构" required maxlength="48"><input name="date" type="date" required aria-label="发布日期"><input name="url" type="url" required placeholder="原文链接 https://…" aria-label="原文链接"><textarea rows="5" name="body" placeholder="粘贴新闻正文或摘要，至少 12 个字。链接仅作引用，不会自动抓取。" minlength="12" maxlength="12000" required aria-label="新闻正文"></textarea><button class="btn" id="submitArticle">保存并重建索引</button></form></details>
+<div id="documents" class="stack"></div></div></dialog>
+<dialog id="report"><div class="stack"><div class="between"><h2>离线检索评测</h2><button class="close" aria-label="关闭">×</button></div><div id="scores"></div></div></dialog>
+<div id="toast" role="status" hidden></div>
+</body></html>

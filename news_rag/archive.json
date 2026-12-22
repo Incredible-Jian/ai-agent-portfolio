@@ -1,0 +1,122 @@
+[
+  {
+    "id": "4o",
+    "date": "2024-05-13",
+    "source": "OpenAI",
+    "title": "GPT-4o 将语音、视觉和文本放进同一模型",
+    "body": "GPT-4o 可以实时处理音频、图像和文字。发布演示包括语音对话、观察画面并回答问题，重点是多模态交互。",
+    "url": "https://openai.com/index/hello-gpt-4o/"
+  },
+  {
+    "id": "schema",
+    "date": "2024-08-06",
+    "source": "OpenAI",
+    "title": "结构化输出让 API 按 JSON Schema 返回数据",
+    "body": "OpenAI 为 API 引入 Structured Outputs。开发者可提供 JSON Schema 约束模型输出的字段与类型，解决仅要求合法 JSON 时仍可能出现的格式偏差。",
+    "url": "https://openai.com/index/introducing-structured-outputs-in-the-api/"
+  },
+  {
+    "id": "o1",
+    "date": "2024-09-12",
+    "source": "OpenAI",
+    "title": "o1-preview 尝试在回答前进行更长时间的推理",
+    "body": "OpenAI 发布推理模型 o1-preview，同时介绍 o1-mini。该系列面向科学、数学及代码中的复杂问题，在给出答案前花更多时间思考。",
+    "url": "https://openai.com/index/introducing-openai-o1-preview/"
+  },
+  {
+    "id": "computer",
+    "date": "2024-10-22",
+    "source": "Anthropic",
+    "title": "Claude 开放电脑操作能力的公开测试",
+    "body": "Anthropic 让开发者通过 API 测试 computer use。Claude 可以根据屏幕截图移动鼠标、点击按钮和输入文字。这项能力随新版 Claude 3.5 Sonnet 一起介绍。",
+    "url": "https://www.anthropic.com/news/3-5-models-and-computer-use"
+  },
+  {
+    "id": "search",
+    "date": "2024-10-31",
+    "source": "OpenAI",
+    "title": "ChatGPT 搜索在答案旁提供网页出处",
+    "body": "ChatGPT search 可以检索网络上的时效信息，回答附有相关网页链接。用户可以主动选择联网搜索，也可以由系统根据问题判断是否搜索。",
+    "url": "https://openai.com/index/introducing-chatgpt-search/"
+  },
+  {
+    "id": "mcp",
+    "date": "2024-11-25",
+    "source": "Anthropic",
+    "title": "Anthropic 开源模型上下文协议 MCP",
+    "body": "MCP 提供统一的开放标准，让 AI 助手连接外部数据源和工具。开发者可以通过 MCP 服务端暴露数据，并由客户端接入，减少为每个系统单独开发连接器的工作。",
+    "url": "https://www.anthropic.com/news/model-context-protocol"
+  },
+  {
+    "id": "v3",
+    "date": "2024-12-26",
+    "source": "DeepSeek",
+    "title": "DeepSeek-V3 发布，采用混合专家架构",
+    "body": "DeepSeek-V3 是一个总参数量为 671B 的 MoE 混合专家模型。发布公告同时提到模型和技术报告开放，以及与既有 API 的兼容性。",
+    "url": "https://api-docs.deepseek.com/news/news1226"
+  },
+  {
+    "id": "r1",
+    "date": "2025-01-20",
+    "source": "DeepSeek",
+    "title": "DeepSeek-R1 开放权重和六个蒸馏模型",
+    "body": "DeepSeek 公布 R1 推理模型和技术报告，模型及代码采用 MIT 许可。团队还开放了从 R1 蒸馏得到的六个小模型，覆盖 Qwen 与 Llama 系列。",
+    "url": "https://api-docs.deepseek.com/news/news250120"
+  },
+  {
+    "id": "research",
+    "date": "2025-02-02",
+    "source": "OpenAI",
+    "title": "深度研究可跨网站查找资料并撰写报告",
+    "body": "OpenAI 在 ChatGPT 中推出 deep research。它能自主执行多步网络调研，分析不同网页与文件中的信息，整合为带来源引用的研究报告。",
+    "url": "https://openai.com/index/introducing-deep-research/"
+  },
+  {
+    "id": "sonnet",
+    "date": "2025-02-24",
+    "source": "Anthropic",
+    "title": "Claude 3.7 Sonnet 支持混合推理",
+    "body": "Claude 3.7 Sonnet 可以快速作答，也可以切换到延长思考模式。Anthropic 同期推出在终端内工作的编程助手 Claude Code 研究预览版。",
+    "url": "https://www.anthropic.com/news/claude-3-7-sonnet"
+  },
+  {
+    "id": "agents",
+    "date": "2025-03-11",
+    "source": "OpenAI",
+    "title": "Responses API 与 Agents SDK 面向智能体开发",
+    "body": "OpenAI 推出 Responses API，提供网页搜索、文件检索和电脑操作等内置工具。开源的 Agents SDK 用于编排智能体协作、任务交接和执行追踪。",
+    "url": "https://openai.com/index/new-tools-for-building-agents/"
+  },
+  {
+    "id": "0324",
+    "date": "2025-03-25",
+    "source": "DeepSeek",
+    "title": "DeepSeek-V3-0324 更新前端开发与工具调用",
+    "body": "DeepSeek 的 V3-0324 更新强调推理、前端开发及工具使用能力的增强，原有 API 调用方式保持不变。新版本也采用 MIT 许可。",
+    "url": "https://api-docs.deepseek.com/news/news250325"
+  },
+  {
+    "id": "codex",
+    "date": "2025-05-16",
+    "source": "OpenAI",
+    "title": "Codex 在云端并行处理编程任务",
+    "body": "OpenAI 发布云端软件工程智能体 Codex 的研究预览。不同任务在各自隔离的环境中执行，可并行编写功能、修复缺陷和运行测试。",
+    "url": "https://openai.com/index/introducing-codex/"
+  },
+  {
+    "id": "claude4",
+    "date": "2025-05-22",
+    "source": "Anthropic",
+    "title": "Claude 4 系列亮相，Claude Code 正式可用",
+    "body": "Anthropic 发布 Claude Opus 4 和 Claude Sonnet 4，强调编程及长时间智能体任务。此前处于研究预览阶段的 Claude Code 在本次发布时正式可用。",
+    "url": "https://www.anthropic.com/news/claude-4"
+  },
+  {
+    "id": "oss",
+    "date": "2025-08-05",
+    "source": "OpenAI",
+    "title": "OpenAI 推出两款 gpt-oss 开放权重推理模型",
+    "body": "gpt-oss-120b 与 gpt-oss-20b 对外开放模型权重，采用 Apache 2.0 许可。开发者可按硬件条件选择不同规模的模型，在本地运行及定制。",
+    "url": "https://openai.com/index/introducing-gpt-oss/"
+  }
+]

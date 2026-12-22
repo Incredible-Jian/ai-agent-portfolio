@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>观澜 · 云资源问数 Agent</title>
+<link rel="stylesheet" href="/web/base.css"><link rel="stylesheet" href="/web/ops.css">
+<script defer src="/web/base.js"></script><script defer src="/web/ops.js"></script></head>
+<body>
+<header><div class="wrap nav"><div class="brand">
+<svg class="logo" viewBox="0 0 40 40" fill="none" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#3557d8"/><path d="M7 23h5l4-11 7 17 4-10h6" stroke="white" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></svg>观澜 <small>云资源问数 Agent</small></div>
+<div class="actions"><a href="/news/">新闻问答 ↗</a><a href="/resume/">简历助手 ↗</a></div></div></header>
+<main class="wrap">
+<div class="hero between"><div><div class="kicker">FLEET ANALYTICS</div><h1>直接问，哪台主机值得关注？</h1><p>3 台主机　·　6,048 条模拟记录　·　2026 年 10 月 1 日至 7 日</p></div>
+<span class="pill">只读演示库</span></div>
+<form id="search" class="card">
+<div class="flex query"><input id="question" required minlength="2" maxlength="240" aria-label="输入资源问题" value="最近 24 小时，哪台主机的 CPU 峰值最高？"><button class="btn" id="ask">分析数据　→</button></div>
+<div class="between options"><div class="flex examples"><button type="button">内存超过 85% 的主机有哪些？</button><button type="button">最近 7 天磁盘平均使用率</button><button type="button">只看 api-01 呢？</button></div>
+<label class="check"><input id="cloud" type="checkbox" disabled>模型规划 <small id="cloudNote"></small></label></div>
+</form>
+<div id="error" class="card" role="alert" hidden></div>
+<div id="result" class="stack" hidden>
+<div class="between intro"><div><div id="scope"></div><h2 id="answer"></h2></div><button class="link" id="export">导出分析记录 ↓</button></div>
+<div class="grid">
+<div class="stack">
+<section class="card stack"><div class="between"><h2 id="metric"></h2><small id="resolution"></small></div><div class="flex" id="legend"></div><svg id="plot" role="img" aria-label="不同主机的资源使用率折线图"></svg><div id="hover" class="note"></div></section>
+<section class="card stack"><div class="between"><h2>主机对比</h2><small>按所选指标降序</small></div>
+<table><thead><tr><th>主机</th><th>峰值</th><th>均值</th><th>超限点数</th></tr></thead><tbody id="stats"></tbody></table></section>
+</div>
+<aside class="stack">
+<section class="card stack"><div class="between"><h2>连续超限</h2><span class="tag" id="count"></span></div><div id="windows"></div><small id="rule"></small></section>
+<section class="card stack"><div class="between"><h2>执行记录</h2><span class="tag" id="mode"></span></div>
+<div id="trace"></div>
+<details id="details"><summary>查看 SQL 与参数</summary><div id="audit"></div></details></section>
+</aside></div></div>
+<footer><span>采样间隔 5 分钟 · 所有“最近”均以 2026-10-08 00:00 为截止点</span><span>LangGraph　/　LangChain Tools　/　SQLite</span></footer>
+</main><div id="toast" role="status" hidden></div></body></html>

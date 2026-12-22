@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>墨尺 · 简历证据助手</title>
+<link rel="stylesheet" href="/web/base.css"><link rel="stylesheet" href="/web/resume.css">
+<script defer src="/web/base.js"></script><script defer src="/web/resume.js"></script></head>
+<body>
+<header><div class="wrap nav">
+<div class="brand"><svg class="logo" viewBox="0 0 40 40" fill="none" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#086e61"/><path d="M11 27V12l9 9 9-9v15M11 21l9 9 9-9" stroke="#adf5d0" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>墨尺 <small>简历证据助手</small></div>
+<div class="actions"><button id="reset" class="link">清空记录</button><a href="/news/">新闻问答 ↗</a><a href="/ops/">云问数 ↗</a></div></div></header>
+<main class="wrap">
+<section class="hero between"><div><h1 id="headline">把岗位要求，落到真实经历上</h1><p id="sub">对照岗位描述，找出有实践支撑的技能和还需要补充的细节。</p></div>
+<div class="steps"><span>录入材料</span><i></i><span>核对证据</span><i></i><span>整理成稿</span></div></section>
+<div class="grid">
+<div class="stack">
+<section class="card stack" id="edit">
+<div class="between"><h2>分析材料</h2><button class="link" id="sample">↻ 填入示例</button></div>
+<div class="field"><div class="between"><label for="jd"><b>目标岗位 JD</b></label><small id="jdLen"></small></div>
+<textarea id="jd" rows="4" maxlength="6000" placeholder="粘贴招聘要求，建议包含具体技术和工作职责"></textarea></div>
+<div class="field"><div class="between"><label for="cv"><b>简历 / 项目经历</b></label>
+<button id="upload" class="link">↑ 导入简历</button><input id="file" type="file" accept=".pdf,.docx,.txt,.md" hidden></div>
+<textarea id="cv" rows="7" maxlength="18000" placeholder="粘贴简历正文，一行一项实践经历"></textarea>
+<div class="between"><small>支持 PDF、DOCX、TXT 和 Markdown</small><small id="cvLen"></small></div></div>
+<div class="between rule"><div><label class="check"><input type="checkbox" id="cloud" disabled>模型精炼</label><small id="cloudNote"></small></div>
+<button class="btn" id="start">核对原文 <span>→</span></button></div>
+</section>
+<section class="card stack" id="review" hidden><div class="between"><h2>确认可写入简历的经历</h2><button class="link back">修改材料</button></div>
+<p class="note">只勾选你亲自做过、能解释实现细节的内容。每次最多 8 条。</p><div id="facts" class="stack"></div>
+<label class="field"><b>补充真实经历（可选）</b><textarea rows="3" id="extra" maxlength="380" placeholder="写清你做了什么、用到什么工具、如何验证。"></textarea></label>
+<div class="between"><small id="count"></small><button class="btn" id="finish">确认并整理 →</button></div>
+</section>
+<section class="card stack" id="done" hidden><div class="between"><h2>简历项目描述</h2><button class="link back">修改材料</button></div>
+<p id="mode" class="note"></p><div id="bullets" class="stack"></div><div class="flex"><button class="btn" id="copy">复制描述</button><button class="btn light" id="save">导出 Markdown</button></div>
+</section>
+</div>
+<aside class="stack">
+<section class="card stack">
+<div class="between"><h2>岗位证据分布</h2><span class="pill" id="status">实时预览</span></div>
+<div id="summary" class="summary"></div><div id="matrix"></div>
+<p class="note">按技术词和实践动词初筛。点击技能可查看依据，覆盖数不代表面试通过率。</p>
+</section>
+<section id="prompts" class="card stack" hidden></section>
+</aside>
+</div>
+<footer><span>本地单人工作区 · 进入核对后保存进度，可随时清空记录</span><span>LangGraph　/　SQLite</span></footer>
+</main><div id="toast" role="status" hidden></div>
+</body></html>

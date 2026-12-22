@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+langgraph
+langgraph-checkpoint-sqlite
+langchain-openai
+langchain-text-splitters
+pypdf
+python-docx
+python-multipart
+rank-bm25
+onnxruntime
+tokenizers==0.22.2
+numpy
+pytest
+httpx

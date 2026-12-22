@@ -1,0 +1,1918 @@
+{
+  "documents": 15,
+  "gate": 0.55,
+  "rrf_k": 20,
+  "methods": {
+    "bm25": {
+      "metrics": {
+        "recall@3": 1.0,
+        "mrr@3": 0.975,
+        "hit@1": 0.95,
+        "answered_positive": 20,
+        "refused_negative": 6
+      },
+      "cases": [
+        {
+          "q": "哪款模型把语音、画面和文本统一起来？",
+          "until": null,
+          "expected": [
+            "4o"
+          ],
+          "top3": [
+            "4o",
+            "mcp",
+            "computer"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.6413
+        },
+        {
+          "q": "怎样约束模型返回字段的类型？",
+          "until": null,
+          "expected": [
+            "schema"
+          ],
+          "top3": [
+            "schema",
+            "claude4",
+            "r1"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.6353
+        },
+        {
+          "q": "o1-preview 的设计思路是什么？",
+          "until": null,
+          "expected": [
+            "o1"
+          ],
+          "top3": [
+            "o1"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.73
+        },
+        {
+          "q": "Claude 怎么在屏幕上点击和打字？",
+          "until": null,
+          "expected": [
+            "computer"
+          ],
+          "top3": [
+            "computer",
+            "claude4",
+            "sonnet"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.5267
+        },
+        {
+          "q": "ChatGPT 搜索如何给出信息来源？",
+          "until": null,
+          "expected": [
+            "search"
+          ],
+          "top3": [
+            "search",
+            "research",
+            "o1"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.621
+        },
+        {
+          "q": "哪个协议让助手统一对接多个数据源？",
+          "until": null,
+          "expected": [
+            "mcp"
+          ],
+          "top3": [
+            "mcp",
+            "sonnet",
+            "schema"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.668
+        },
+        {
+          "q": "哪个 MoE 模型总参数量为 671B？",
+          "until": null,
+          "expected": [
+            "v3"
+          ],
+          "top3": [
+            "v3",
+            "r1",
+            "oss"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.5636
+        },
+        {
+          "q": "DeepSeek-R1 开放了多少个蒸馏模型？",
+          "until": null,
+          "expected": [
+            "r1"
+          ],
+          "top3": [
+            "r1",
+            "v3",
+            "oss"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.7305
+        },
+        {
+          "q": "哪项功能可以帮我查很多网站并写调研报告？",
+          "until": null,
+          "expected": [
+            "research"
+          ],
+          "top3": [
+            "research",
+            "codex",
+            "search"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.661
+        },
+        {
+          "q": "Claude Code 最初是在什么时候预览的？",
+          "until": "2025-03-01",
+          "expected": [
+            "sonnet"
+          ],
+          "top3": [
+            "sonnet",
+            "computer"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.4196
+        },
+        {
+          "q": "OpenAI 为开发 Agent 提供了哪些内置工具？",
+          "until": null,
+          "expected": [
+            "agents"
+          ],
+          "top3": [
+            "agents",
+            "mcp",
+            "0324"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.6269
+        },
+        {
+          "q": "V3-0324 在前端开发上有哪些变化？",
+          "until": null,
+          "expected": [
+            "0324"
+          ],
+          "top3": [
+            "0324",
+            "v3",
+            "mcp"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.7304
+        },
+        {
+          "q": "哪个云端编程助手可以同时修几个 bug？",
+          "until": null,
+          "expected": [
+            "codex"
+          ],
+          "top3": [
+            "sonnet",
+            "codex",
+            "mcp"
+          ],
+          "rr": 0.5,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.6199
+        },
+        {
+          "q": "Claude Code 何时结束研究预览正式可用？",
+          "until": null,
+          "expected": [
+            "claude4"
+          ],
+          "top3": [
+            "claude4",
+            "sonnet",
+            "codex"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.6004
+        },
+        {
+          "q": "gpt-oss 开放权重有哪些尺寸？",
+          "until": null,
+          "expected": [
+            "oss"
+          ],
+          "top3": [
+            "oss",
+            "r1",
+            "4o"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.7399
+        },
+        {
+          "q": "Claude Code 从预览到正式可用经历了哪些发布？",
+          "until": null,
+          "expected": [
+            "sonnet",
+            "claude4"
+          ],
+          "top3": [
+            "claude4",
+            "sonnet",
+            "codex"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.6206
+        },
+        {
+          "q": "OpenAI 和 Anthropic 谁推出了电脑操作能力？",
+          "until": null,
+          "expected": [
+            "computer",
+            "agents"
+          ],
+          "top3": [
+            "computer",
+            "agents",
+            "sonnet"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.655
+        },
+        {
+          "q": "OpenAI 的联网搜索和深度研究有什么差别？",
+          "until": null,
+          "expected": [
+            "search",
+            "research"
+          ],
+          "top3": [
+            "search",
+            "research",
+            "agents"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.7236
+        },
+        {
+          "q": "如何保证生成的 JSON 结构符合预期？",
+          "until": null,
+          "expected": [
+            "schema"
+          ],
+          "top3": [
+            "schema"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.482
+        },
+        {
+          "q": "MCP 是谁开源的？",
+          "until": null,
+          "expected": [
+            "mcp"
+          ],
+          "top3": [
+            "mcp",
+            "agents"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.6457
+        },
+        {
+          "q": "上海明天会下雨吗？",
+          "until": null,
+          "expected": [],
+          "top3": [],
+          "rr": 0,
+          "recall": null,
+          "abstained": true,
+          "max_cosine": 0
+        },
+        {
+          "q": "世界杯决赛比分是多少？",
+          "until": null,
+          "expected": [],
+          "top3": [
+            "4o"
+          ],
+          "rr": 0,
+          "recall": null,
+          "abstained": true,
+          "max_cosine": 0.2552
+        },
+        {
+          "q": "如何用空气炸锅做蛋糕？",
+          "until": null,
+          "expected": [],
+          "top3": [],
+          "rr": 0,
+          "recall": null,
+          "abstained": true,
+          "max_cosine": 0
+        },
+        {
+          "q": "长江大桥每天车流量是多少？",
+          "until": null,
+          "expected": [],
+          "top3": [
+            "4o"
+          ],
+          "rr": 0,
+          "recall": null,
+          "abstained": true,
+          "max_cosine": 0.2787
+        },
+        {
+          "q": "R1 的蒸馏模型什么时候发布？",
+          "until": "2024-01-01",
+          "expected": [],
+          "top3": [],
+          "rr": 0,
+          "recall": null,
+          "abstained": true,
+          "max_cosine": 0
+        },
+        {
+          "q": "GPT-4o 的训练电费是多少？",
+          "until": null,
+          "expected": [],
+          "top3": [
+            "4o",
+            "oss"
+          ],
+          "rr": 0,
+          "recall": null,
+          "abstained": true,
+          "max_cosine": 0.4953
+        }
+      ]
+    },
+    "dense": {
+      "metrics": {
+        "recall@3": 0.975,
+        "mrr@3": 0.9333333333333333,
+        "hit@1": 0.9,
+        "answered_positive": 20,
+        "refused_negative": 6
+      },
+      "cases": [
+        {
+          "q": "哪款模型把语音、画面和文本统一起来？",
+          "until": null,
+          "expected": [
+            "4o"
+          ],
+          "top3": [
+            "4o",
+            "mcp",
+            "schema"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.6413
+        },
+        {
+          "q": "怎样约束模型返回字段的类型？",
+          "until": null,
+          "expected": [
+            "schema"
+          ],
+          "top3": [
+            "schema",
+            "4o",
+            "mcp"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.6353
+        },
+        {
+          "q": "o1-preview 的设计思路是什么？",
+          "until": null,
+          "expected": [
+            "o1"
+          ],
+          "top3": [
+            "o1",
+            "v3",
+            "4o"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.73
+        },
+        {
+          "q": "Claude 怎么在屏幕上点击和打字？",
+          "until": null,
+          "expected": [
+            "computer"
+          ],
+          "top3": [
+            "computer",
+            "4o",
+            "schema"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.5267
+        },
+        {
+          "q": "ChatGPT 搜索如何给出信息来源？",
+          "until": null,
+          "expected": [
+            "search"
+          ],
+          "top3": [
+            "search",
+            "research",
+            "agents"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.621
+        },
+        {
+          "q": "哪个协议让助手统一对接多个数据源？",
+          "until": null,
+          "expected": [
+            "mcp"
+          ],
+          "top3": [
+            "mcp",
+            "agents",
+            "schema"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.668
+        },
+        {
+          "q": "哪个 MoE 模型总参数量为 671B？",
+          "until": null,
+          "expected": [
+            "v3"
+          ],
+          "top3": [
+            "v3",
+            "r1",
+            "o1"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.5636
+        },
+        {
+          "q": "DeepSeek-R1 开放了多少个蒸馏模型？",
+          "until": null,
+          "expected": [
+            "r1"
+          ],
+          "top3": [
+            "r1",
+            "v3",
+            "oss"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.7305
+        },
+        {
+          "q": "哪项功能可以帮我查很多网站并写调研报告？",
+          "until": null,
+          "expected": [
+            "research"
+          ],
+          "top3": [
+            "research",
+            "search",
+            "agents"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.661
+        },
+        {
+          "q": "Claude Code 最初是在什么时候预览的？",
+          "until": "2025-03-01",
+          "expected": [
+            "sonnet"
+          ],
+          "top3": [
+            "o1",
+            "research",
+            "sonnet"
+          ],
+          "rr": 0.3333333333333333,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.4788
+        },
+        {
+          "q": "OpenAI 为开发 Agent 提供了哪些内置工具？",
+          "until": null,
+          "expected": [
+            "agents"
+          ],
+          "top3": [
+            "agents",
+            "mcp",
+            "computer"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.6269
+        },
+        {
+          "q": "V3-0324 在前端开发上有哪些变化？",
+          "until": null,
+          "expected": [
+            "0324"
+          ],
+          "top3": [
+            "0324",
+            "sonnet",
+            "r1"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.7304
+        },
+        {
+          "q": "哪个云端编程助手可以同时修几个 bug？",
+          "until": null,
+          "expected": [
+            "codex"
+          ],
+          "top3": [
+            "codex",
+            "sonnet",
+            "agents"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.6199
+        },
+        {
+          "q": "Claude Code 何时结束研究预览正式可用？",
+          "until": null,
+          "expected": [
+            "claude4"
+          ],
+          "top3": [
+            "claude4",
+            "sonnet",
+            "research"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.6004
+        },
+        {
+          "q": "gpt-oss 开放权重有哪些尺寸？",
+          "until": null,
+          "expected": [
+            "oss"
+          ],
+          "top3": [
+            "oss",
+            "r1",
+            "v3"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.7399
+        },
+        {
+          "q": "Claude Code 从预览到正式可用经历了哪些发布？",
+          "until": null,
+          "expected": [
+            "sonnet",
+            "claude4"
+          ],
+          "top3": [
+            "claude4",
+            "codex",
+            "r1"
+          ],
+          "rr": 1.0,
+          "recall": 0.5,
+          "abstained": false,
+          "max_cosine": 0.6206
+        },
+        {
+          "q": "OpenAI 和 Anthropic 谁推出了电脑操作能力？",
+          "until": null,
+          "expected": [
+            "computer",
+            "agents"
+          ],
+          "top3": [
+            "agents",
+            "computer",
+            "codex"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.655
+        },
+        {
+          "q": "OpenAI 的联网搜索和深度研究有什么差别？",
+          "until": null,
+          "expected": [
+            "search",
+            "research"
+          ],
+          "top3": [
+            "research",
+            "agents",
+            "search"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.7236
+        },
+        {
+          "q": "如何保证生成的 JSON 结构符合预期？",
+          "until": null,
+          "expected": [
+            "schema"
+          ],
+          "top3": [
+            "codex",
+            "sonnet",
+            "schema"
+          ],
+          "rr": 0.3333333333333333,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.4944
+        },
+        {
+          "q": "MCP 是谁开源的？",
+          "until": null,
+          "expected": [
+            "mcp"
+          ],
+          "top3": [
+            "mcp",
+            "agents",
+            "r1"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.6457
+        },
+        {
+          "q": "上海明天会下雨吗？",
+          "until": null,
+          "expected": [],
+          "top3": [
+            "codex",
+            "sonnet",
+            "mcp"
+          ],
+          "rr": 0,
+          "recall": null,
+          "abstained": true,
+          "max_cosine": 0.2801
+        },
+        {
+          "q": "世界杯决赛比分是多少？",
+          "until": null,
+          "expected": [],
+          "top3": [
+            "r1",
+            "computer",
+            "sonnet"
+          ],
+          "rr": 0,
+          "recall": null,
+          "abstained": true,
+          "max_cosine": 0.3752
+        },
+        {
+          "q": "如何用空气炸锅做蛋糕？",
+          "until": null,
+          "expected": [],
+          "top3": [
+            "r1",
+            "4o",
+            "schema"
+          ],
+          "rr": 0,
+          "recall": null,
+          "abstained": true,
+          "max_cosine": 0.3502
+        },
+        {
+          "q": "长江大桥每天车流量是多少？",
+          "until": null,
+          "expected": [],
+          "top3": [
+            "sonnet",
+            "oss",
+            "o1"
+          ],
+          "rr": 0,
+          "recall": null,
+          "abstained": true,
+          "max_cosine": 0.3341
+        },
+        {
+          "q": "R1 的蒸馏模型什么时候发布？",
+          "until": "2024-01-01",
+          "expected": [],
+          "top3": [],
+          "rr": 0,
+          "recall": null,
+          "abstained": true,
+          "max_cosine": 0
+        },
+        {
+          "q": "GPT-4o 的训练电费是多少？",
+          "until": null,
+          "expected": [],
+          "top3": [
+            "4o",
+            "v3",
+            "r1"
+          ],
+          "rr": 0,
+          "recall": null,
+          "abstained": true,
+          "max_cosine": 0.4953
+        }
+      ]
+    },
+    "hybrid": {
+      "metrics": {
+        "recall@3": 1.0,
+        "mrr@3": 0.975,
+        "hit@1": 0.95,
+        "answered_positive": 20,
+        "refused_negative": 6
+      },
+      "cases": [
+        {
+          "q": "哪款模型把语音、画面和文本统一起来？",
+          "until": null,
+          "expected": [
+            "4o"
+          ],
+          "top3": [
+            "4o",
+            "mcp",
+            "schema"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.6413
+        },
+        {
+          "q": "怎样约束模型返回字段的类型？",
+          "until": null,
+          "expected": [
+            "schema"
+          ],
+          "top3": [
+            "schema",
+            "r1",
+            "4o"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.6353
+        },
+        {
+          "q": "o1-preview 的设计思路是什么？",
+          "until": null,
+          "expected": [
+            "o1"
+          ],
+          "top3": [
+            "o1",
+            "v3",
+            "4o"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.73
+        },
+        {
+          "q": "Claude 怎么在屏幕上点击和打字？",
+          "until": null,
+          "expected": [
+            "computer"
+          ],
+          "top3": [
+            "computer",
+            "claude4",
+            "sonnet"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.5267
+        },
+        {
+          "q": "ChatGPT 搜索如何给出信息来源？",
+          "until": null,
+          "expected": [
+            "search"
+          ],
+          "top3": [
+            "search",
+            "research",
+            "agents"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.621
+        },
+        {
+          "q": "哪个协议让助手统一对接多个数据源？",
+          "until": null,
+          "expected": [
+            "mcp"
+          ],
+          "top3": [
+            "mcp",
+            "sonnet",
+            "schema"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.668
+        },
+        {
+          "q": "哪个 MoE 模型总参数量为 671B？",
+          "until": null,
+          "expected": [
+            "v3"
+          ],
+          "top3": [
+            "v3",
+            "r1",
+            "4o"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.5636
+        },
+        {
+          "q": "DeepSeek-R1 开放了多少个蒸馏模型？",
+          "until": null,
+          "expected": [
+            "r1"
+          ],
+          "top3": [
+            "r1",
+            "v3",
+            "oss"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.7305
+        },
+        {
+          "q": "哪项功能可以帮我查很多网站并写调研报告？",
+          "until": null,
+          "expected": [
+            "research"
+          ],
+          "top3": [
+            "research",
+            "search",
+            "codex"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.661
+        },
+        {
+          "q": "Claude Code 最初是在什么时候预览的？",
+          "until": "2025-03-01",
+          "expected": [
+            "sonnet"
+          ],
+          "top3": [
+            "sonnet",
+            "computer",
+            "o1"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.4788
+        },
+        {
+          "q": "OpenAI 为开发 Agent 提供了哪些内置工具？",
+          "until": null,
+          "expected": [
+            "agents"
+          ],
+          "top3": [
+            "agents",
+            "mcp",
+            "0324"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.6269
+        },
+        {
+          "q": "V3-0324 在前端开发上有哪些变化？",
+          "until": null,
+          "expected": [
+            "0324"
+          ],
+          "top3": [
+            "0324",
+            "mcp",
+            "v3"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.7304
+        },
+        {
+          "q": "哪个云端编程助手可以同时修几个 bug？",
+          "until": null,
+          "expected": [
+            "codex"
+          ],
+          "top3": [
+            "sonnet",
+            "codex",
+            "mcp"
+          ],
+          "rr": 0.5,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.6199
+        },
+        {
+          "q": "Claude Code 何时结束研究预览正式可用？",
+          "until": null,
+          "expected": [
+            "claude4"
+          ],
+          "top3": [
+            "claude4",
+            "sonnet",
+            "codex"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.6004
+        },
+        {
+          "q": "gpt-oss 开放权重有哪些尺寸？",
+          "until": null,
+          "expected": [
+            "oss"
+          ],
+          "top3": [
+            "oss",
+            "r1",
+            "v3"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.7399
+        },
+        {
+          "q": "Claude Code 从预览到正式可用经历了哪些发布？",
+          "until": null,
+          "expected": [
+            "sonnet",
+            "claude4"
+          ],
+          "top3": [
+            "claude4",
+            "codex",
+            "sonnet"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.6206
+        },
+        {
+          "q": "OpenAI 和 Anthropic 谁推出了电脑操作能力？",
+          "until": null,
+          "expected": [
+            "computer",
+            "agents"
+          ],
+          "top3": [
+            "computer",
+            "agents",
+            "sonnet"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.655
+        },
+        {
+          "q": "OpenAI 的联网搜索和深度研究有什么差别？",
+          "until": null,
+          "expected": [
+            "search",
+            "research"
+          ],
+          "top3": [
+            "research",
+            "search",
+            "agents"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.7236
+        },
+        {
+          "q": "如何保证生成的 JSON 结构符合预期？",
+          "until": null,
+          "expected": [
+            "schema"
+          ],
+          "top3": [
+            "schema",
+            "codex",
+            "sonnet"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.4944
+        },
+        {
+          "q": "MCP 是谁开源的？",
+          "until": null,
+          "expected": [
+            "mcp"
+          ],
+          "top3": [
+            "mcp",
+            "agents",
+            "r1"
+          ],
+          "rr": 1.0,
+          "recall": 1.0,
+          "abstained": false,
+          "max_cosine": 0.6457
+        },
+        {
+          "q": "上海明天会下雨吗？",
+          "until": null,
+          "expected": [],
+          "top3": [
+            "codex",
+            "sonnet",
+            "mcp"
+          ],
+          "rr": 0,
+          "recall": null,
+          "abstained": true,
+          "max_cosine": 0.2801
+        },
+        {
+          "q": "世界杯决赛比分是多少？",
+          "until": null,
+          "expected": [],
+          "top3": [
+            "4o",
+            "r1",
+            "computer"
+          ],
+          "rr": 0,
+          "recall": null,
+          "abstained": true,
+          "max_cosine": 0.3752
+        },
+        {
+          "q": "如何用空气炸锅做蛋糕？",
+          "until": null,
+          "expected": [],
+          "top3": [
+            "r1",
+            "4o",
+            "schema"
+          ],
+          "rr": 0,
+          "recall": null,
+          "abstained": true,
+          "max_cosine": 0.3502
+        },
+        {
+          "q": "长江大桥每天车流量是多少？",
+          "until": null,
+          "expected": [],
+          "top3": [
+            "4o",
+            "sonnet",
+            "oss"
+          ],
+          "rr": 0,
+          "recall": null,
+          "abstained": true,
+          "max_cosine": 0.3341
+        },
+        {
+          "q": "R1 的蒸馏模型什么时候发布？",
+          "until": "2024-01-01",
+          "expected": [],
+          "top3": [],
+          "rr": 0,
+          "recall": null,
+          "abstained": true,
+          "max_cosine": 0
+        },
+        {
+          "q": "GPT-4o 的训练电费是多少？",
+          "until": null,
+          "expected": [],
+          "top3": [
+            "4o",
+            "oss",
+            "v3"
+          ],
+          "rr": 0,
+          "recall": null,
+          "abstained": true,
+          "max_cosine": 0.4953
+        }
+      ]
+    }
+  },
+  "challenge": {
+    "documents": 15,
+    "gate": 0.55,
+    "rrf_k": 20,
+    "methods": {
+      "bm25": {
+        "metrics": {
+          "recall@3": 0.8,
+          "mrr@3": 0.7666666666666667,
+          "hit@1": 0.7,
+          "answered_positive": 10,
+          "refused_negative": 3
+        },
+        "cases": [
+          {
+            "q": "哪项标准能减少逐个系统写连接器的麻烦？",
+            "until": null,
+            "expected": [
+              "mcp"
+            ],
+            "top3": [
+              "mcp",
+              "search"
+            ],
+            "rr": 1.0,
+            "recall": 1.0,
+            "abstained": false,
+            "max_cosine": 0.5521
+          },
+          {
+            "q": "如何让返回对象严格遵守我指定的数据类型？",
+            "until": null,
+            "expected": [
+              "schema"
+            ],
+            "top3": [
+              "schema",
+              "mcp"
+            ],
+            "rr": 1.0,
+            "recall": 1.0,
+            "abstained": false,
+            "max_cosine": 0.5622
+          },
+          {
+            "q": "哪两次发布分别涉及会用鼠标的模型和开发者可用的电脑工具？",
+            "until": null,
+            "expected": [
+              "computer",
+              "agents"
+            ],
+            "top3": [
+              "claude4",
+              "oss",
+              "computer"
+            ],
+            "rr": 0.3333333333333333,
+            "recall": 0.5,
+            "abstained": false,
+            "max_cosine": 0.5648
+          },
+          {
+            "q": "哪次更新让我能直接在命令行让 AI 帮我写代码？",
+            "until": "2025-04-01",
+            "expected": [
+              "sonnet"
+            ],
+            "top3": [
+              "0324",
+              "mcp",
+              "r1"
+            ],
+            "rr": 0,
+            "recall": 0.0,
+            "abstained": false,
+            "max_cosine": 0.5393
+          },
+          {
+            "q": "什么产品可以交付有引用的跨站研究成果？",
+            "until": null,
+            "expected": [
+              "research"
+            ],
+            "top3": [
+              "research",
+              "sonnet",
+              "search"
+            ],
+            "rr": 1.0,
+            "recall": 1.0,
+            "abstained": false,
+            "max_cosine": 0.58
+          },
+          {
+            "q": "哪两款推理模型可以自行下载并按硬件选大小？",
+            "until": null,
+            "expected": [
+              "oss"
+            ],
+            "top3": [
+              "oss",
+              "r1",
+              "o1"
+            ],
+            "rr": 1.0,
+            "recall": 1.0,
+            "abstained": false,
+            "max_cosine": 0.5943
+          },
+          {
+            "q": "哪些公告说明了采用 MIT 授权的模型？",
+            "until": null,
+            "expected": [
+              "r1",
+              "0324"
+            ],
+            "top3": [
+              "v3",
+              "oss",
+              "r1"
+            ],
+            "rr": 0.3333333333333333,
+            "recall": 0.5,
+            "abstained": false,
+            "max_cosine": 0.6288
+          },
+          {
+            "q": "想让多个代码修复任务在隔离环境里同时跑，可以用什么？",
+            "until": null,
+            "expected": [
+              "codex"
+            ],
+            "top3": [
+              "codex",
+              "o1",
+              "v3"
+            ],
+            "rr": 1.0,
+            "recall": 1.0,
+            "abstained": false,
+            "max_cosine": 0.5156
+          },
+          {
+            "q": "哪个模型能兼顾听、看和即时对话？",
+            "until": null,
+            "expected": [
+              "4o"
+            ],
+            "top3": [
+              "4o",
+              "r1",
+              "oss"
+            ],
+            "rr": 1.0,
+            "recall": 1.0,
+            "abstained": false,
+            "max_cosine": 0.5637
+          },
+          {
+            "q": "2024 年底之前推出的专家混合模型有多少参数？",
+            "until": "2024-12-31",
+            "expected": [
+              "v3"
+            ],
+            "top3": [
+              "v3",
+              "schema",
+              "4o"
+            ],
+            "rr": 1.0,
+            "recall": 1.0,
+            "abstained": false,
+            "max_cosine": 0.6564
+          },
+          {
+            "q": "Claude Code 每月订阅价格是多少？",
+            "until": null,
+            "expected": [],
+            "top3": [
+              "claude4",
+              "sonnet",
+              "4o"
+            ],
+            "rr": 0,
+            "recall": null,
+            "abstained": true,
+            "max_cosine": 0.4401
+          },
+          {
+            "q": "MCP 使用的默认网络端口是多少？",
+            "until": null,
+            "expected": [],
+            "top3": [
+              "research",
+              "mcp",
+              "0324"
+            ],
+            "rr": 0,
+            "recall": null,
+            "abstained": false,
+            "max_cosine": 0.521
+          },
+          {
+            "q": "深圳地铁七号线怎么换乘？",
+            "until": null,
+            "expected": [],
+            "top3": [],
+            "rr": 0,
+            "recall": null,
+            "abstained": true,
+            "max_cosine": 0
+          },
+          {
+            "q": "DeepSeek-R1 的训练用了多少张显卡？",
+            "until": null,
+            "expected": [],
+            "top3": [
+              "r1",
+              "v3",
+              "0324"
+            ],
+            "rr": 0,
+            "recall": null,
+            "abstained": true,
+            "max_cosine": 0.5285
+          }
+        ]
+      },
+      "dense": {
+        "metrics": {
+          "recall@3": 0.95,
+          "mrr@3": 0.9333333333333333,
+          "hit@1": 0.9,
+          "answered_positive": 10,
+          "refused_negative": 4
+        },
+        "cases": [
+          {
+            "q": "哪项标准能减少逐个系统写连接器的麻烦？",
+            "until": null,
+            "expected": [
+              "mcp"
+            ],
+            "top3": [
+              "mcp",
+              "schema",
+              "0324"
+            ],
+            "rr": 1.0,
+            "recall": 1.0,
+            "abstained": false,
+            "max_cosine": 0.5521
+          },
+          {
+            "q": "如何让返回对象严格遵守我指定的数据类型？",
+            "until": null,
+            "expected": [
+              "schema"
+            ],
+            "top3": [
+              "schema",
+              "mcp",
+              "4o"
+            ],
+            "rr": 1.0,
+            "recall": 1.0,
+            "abstained": false,
+            "max_cosine": 0.5622
+          },
+          {
+            "q": "哪两次发布分别涉及会用鼠标的模型和开发者可用的电脑工具？",
+            "until": null,
+            "expected": [
+              "computer",
+              "agents"
+            ],
+            "top3": [
+              "computer",
+              "mcp",
+              "agents"
+            ],
+            "rr": 1.0,
+            "recall": 1.0,
+            "abstained": false,
+            "max_cosine": 0.5648
+          },
+          {
+            "q": "哪次更新让我能直接在命令行让 AI 帮我写代码？",
+            "until": "2025-04-01",
+            "expected": [
+              "sonnet"
+            ],
+            "top3": [
+              "schema",
+              "0324",
+              "sonnet"
+            ],
+            "rr": 0.3333333333333333,
+            "recall": 1.0,
+            "abstained": false,
+            "max_cosine": 0.5666
+          },
+          {
+            "q": "什么产品可以交付有引用的跨站研究成果？",
+            "until": null,
+            "expected": [
+              "research"
+            ],
+            "top3": [
+              "research",
+              "agents",
+              "sonnet"
+            ],
+            "rr": 1.0,
+            "recall": 1.0,
+            "abstained": false,
+            "max_cosine": 0.58
+          },
+          {
+            "q": "哪两款推理模型可以自行下载并按硬件选大小？",
+            "until": null,
+            "expected": [
+              "oss"
+            ],
+            "top3": [
+              "oss",
+              "sonnet",
+              "o1"
+            ],
+            "rr": 1.0,
+            "recall": 1.0,
+            "abstained": false,
+            "max_cosine": 0.5943
+          },
+          {
+            "q": "哪些公告说明了采用 MIT 授权的模型？",
+            "until": null,
+            "expected": [
+              "r1",
+              "0324"
+            ],
+            "top3": [
+              "r1",
+              "v3",
+              "o1"
+            ],
+            "rr": 1.0,
+            "recall": 0.5,
+            "abstained": false,
+            "max_cosine": 0.6288
+          },
+          {
+            "q": "想让多个代码修复任务在隔离环境里同时跑，可以用什么？",
+            "until": null,
+            "expected": [
+              "codex"
+            ],
+            "top3": [
+              "codex",
+              "schema",
+              "sonnet"
+            ],
+            "rr": 1.0,
+            "recall": 1.0,
+            "abstained": false,
+            "max_cosine": 0.5156
+          },
+          {
+            "q": "哪个模型能兼顾听、看和即时对话？",
+            "until": null,
+            "expected": [
+              "4o"
+            ],
+            "top3": [
+              "4o",
+              "o1",
+              "sonnet"
+            ],
+            "rr": 1.0,
+            "recall": 1.0,
+            "abstained": false,
+            "max_cosine": 0.5637
+          },
+          {
+            "q": "2024 年底之前推出的专家混合模型有多少参数？",
+            "until": "2024-12-31",
+            "expected": [
+              "v3"
+            ],
+            "top3": [
+              "v3",
+              "o1",
+              "4o"
+            ],
+            "rr": 1.0,
+            "recall": 1.0,
+            "abstained": false,
+            "max_cosine": 0.6564
+          },
+          {
+            "q": "Claude Code 每月订阅价格是多少？",
+            "until": null,
+            "expected": [],
+            "top3": [
+              "claude4",
+              "schema",
+              "sonnet"
+            ],
+            "rr": 0,
+            "recall": null,
+            "abstained": true,
+            "max_cosine": 0.4401
+          },
+          {
+            "q": "MCP 使用的默认网络端口是多少？",
+            "until": null,
+            "expected": [],
+            "top3": [
+              "mcp",
+              "sonnet",
+              "codex"
+            ],
+            "rr": 0,
+            "recall": null,
+            "abstained": true,
+            "max_cosine": 0.521
+          },
+          {
+            "q": "深圳地铁七号线怎么换乘？",
+            "until": null,
+            "expected": [],
+            "top3": [
+              "sonnet",
+              "0324",
+              "4o"
+            ],
+            "rr": 0,
+            "recall": null,
+            "abstained": true,
+            "max_cosine": 0.3879
+          },
+          {
+            "q": "DeepSeek-R1 的训练用了多少张显卡？",
+            "until": null,
+            "expected": [],
+            "top3": [
+              "r1",
+              "v3",
+              "oss"
+            ],
+            "rr": 0,
+            "recall": null,
+            "abstained": true,
+            "max_cosine": 0.5285
+          }
+        ]
+      },
+      "hybrid": {
+        "metrics": {
+          "recall@3": 0.8,
+          "mrr@3": 0.85,
+          "hit@1": 0.8,
+          "answered_positive": 10,
+          "refused_negative": 3
+        },
+        "cases": [
+          {
+            "q": "哪项标准能减少逐个系统写连接器的麻烦？",
+            "until": null,
+            "expected": [
+              "mcp"
+            ],
+            "top3": [
+              "mcp",
+              "search",
+              "schema"
+            ],
+            "rr": 1.0,
+            "recall": 1.0,
+            "abstained": false,
+            "max_cosine": 0.5521
+          },
+          {
+            "q": "如何让返回对象严格遵守我指定的数据类型？",
+            "until": null,
+            "expected": [
+              "schema"
+            ],
+            "top3": [
+              "schema",
+              "mcp",
+              "4o"
+            ],
+            "rr": 1.0,
+            "recall": 1.0,
+            "abstained": false,
+            "max_cosine": 0.5622
+          },
+          {
+            "q": "哪两次发布分别涉及会用鼠标的模型和开发者可用的电脑工具？",
+            "until": null,
+            "expected": [
+              "computer",
+              "agents"
+            ],
+            "top3": [
+              "computer",
+              "claude4",
+              "mcp"
+            ],
+            "rr": 1.0,
+            "recall": 0.5,
+            "abstained": false,
+            "max_cosine": 0.5648
+          },
+          {
+            "q": "哪次更新让我能直接在命令行让 AI 帮我写代码？",
+            "until": "2025-04-01",
+            "expected": [
+              "sonnet"
+            ],
+            "top3": [
+              "0324",
+              "mcp",
+              "o1"
+            ],
+            "rr": 0,
+            "recall": 0.0,
+            "abstained": false,
+            "max_cosine": 0.5666
+          },
+          {
+            "q": "什么产品可以交付有引用的跨站研究成果？",
+            "until": null,
+            "expected": [
+              "research"
+            ],
+            "top3": [
+              "research",
+              "sonnet",
+              "4o"
+            ],
+            "rr": 1.0,
+            "recall": 1.0,
+            "abstained": false,
+            "max_cosine": 0.58
+          },
+          {
+            "q": "哪两款推理模型可以自行下载并按硬件选大小？",
+            "until": null,
+            "expected": [
+              "oss"
+            ],
+            "top3": [
+              "oss",
+              "r1",
+              "sonnet"
+            ],
+            "rr": 1.0,
+            "recall": 1.0,
+            "abstained": false,
+            "max_cosine": 0.5943
+          },
+          {
+            "q": "哪些公告说明了采用 MIT 授权的模型？",
+            "until": null,
+            "expected": [
+              "r1",
+              "0324"
+            ],
+            "top3": [
+              "v3",
+              "r1",
+              "oss"
+            ],
+            "rr": 0.5,
+            "recall": 0.5,
+            "abstained": false,
+            "max_cosine": 0.6288
+          },
+          {
+            "q": "想让多个代码修复任务在隔离环境里同时跑，可以用什么？",
+            "until": null,
+            "expected": [
+              "codex"
+            ],
+            "top3": [
+              "codex",
+              "sonnet",
+              "r1"
+            ],
+            "rr": 1.0,
+            "recall": 1.0,
+            "abstained": false,
+            "max_cosine": 0.5156
+          },
+          {
+            "q": "哪个模型能兼顾听、看和即时对话？",
+            "until": null,
+            "expected": [
+              "4o"
+            ],
+            "top3": [
+              "4o",
+              "o1",
+              "r1"
+            ],
+            "rr": 1.0,
+            "recall": 1.0,
+            "abstained": false,
+            "max_cosine": 0.5637
+          },
+          {
+            "q": "2024 年底之前推出的专家混合模型有多少参数？",
+            "until": "2024-12-31",
+            "expected": [
+              "v3"
+            ],
+            "top3": [
+              "v3",
+              "schema",
+              "o1"
+            ],
+            "rr": 1.0,
+            "recall": 1.0,
+            "abstained": false,
+            "max_cosine": 0.6564
+          },
+          {
+            "q": "Claude Code 每月订阅价格是多少？",
+            "until": null,
+            "expected": [],
+            "top3": [
+              "claude4",
+              "sonnet",
+              "4o"
+            ],
+            "rr": 0,
+            "recall": null,
+            "abstained": true,
+            "max_cosine": 0.4401
+          },
+          {
+            "q": "MCP 使用的默认网络端口是多少？",
+            "until": null,
+            "expected": [],
+            "top3": [
+              "mcp",
+              "4o",
+              "0324"
+            ],
+            "rr": 0,
+            "recall": null,
+            "abstained": false,
+            "max_cosine": 0.521
+          },
+          {
+            "q": "深圳地铁七号线怎么换乘？",
+            "until": null,
+            "expected": [],
+            "top3": [
+              "sonnet",
+              "0324",
+              "4o"
+            ],
+            "rr": 0,
+            "recall": null,
+            "abstained": true,
+            "max_cosine": 0.3879
+          },
+          {
+            "q": "DeepSeek-R1 的训练用了多少张显卡？",
+            "until": null,
+            "expected": [],
+            "top3": [
+              "r1",
+              "v3",
+              "0324"
+            ],
+            "rr": 0,
+            "recall": null,
+            "abstained": true,
+            "max_cosine": 0.5285
+          }
+        ]
+      }
+    }
+  }
+}

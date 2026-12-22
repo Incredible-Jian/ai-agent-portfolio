@@ -1,0 +1,54 @@
+*{box-sizing:border-box}
+:root{--ink:#182e32;--muted:#617678;--line:#dbe5e3;--paper:#f3f7f6;--accent:#086e61;--wash:#e2f4ed;--dark:#113b38;--orange:#c3742d;--card:#fff}
+body{margin:0;color:var(--ink);background:var(--paper);font:14px/1.65 "Segoe UI","Microsoft YaHei UI","PingFang SC",sans-serif}
+[hidden]{display:none!important}
+button,textarea,input,select{font:inherit;color:inherit}
+button,a,summary,select,input[type=checkbox]{cursor:pointer}
+button{border:0;background:none;padding:0;font-weight:600}
+button:hover,a:hover{filter:brightness(.86)}
+button:disabled{cursor:default;opacity:.55}
+a{text-decoration:none;color:var(--accent)}
+h1,h2,h3,p{margin:0}
+h1{font-size:32px;line-height:1.4;letter-spacing:-1px;font-weight:700}
+h2{font-size:18px;letter-spacing:-.4px}
+h3{font-size:15px}
+small,.note{font-size:12px;color:var(--muted)}
+.wrap{width:min(1152px,92%);margin:auto}
+.flex,.between,.brand,.nav,.steps,.actions,.tag,.btn,.pill,.check{display:flex;align-items:center;gap:10px}
+.between{justify-content:space-between}
+.flex,.actions{flex-wrap:wrap}
+header{background:var(--card);border-bottom:1px solid var(--line)}
+.nav{height:74px;justify-content:space-between}
+.brand{font-size:21px;letter-spacing:-.6px;font-weight:750;color:var(--ink)}
+.logo{width:35px;height:35px;display:block}
+.brand small{border-left:1px solid var(--line);padding-left:14px;margin-left:5px;font-weight:500;letter-spacing:1px}
+.nav a,.nav button{font-size:13px;font-weight:500}
+.kicker,.num,.mono{font:600 11px/1.5 Consolas,monospace;letter-spacing:1.5px;color:var(--accent)}
+.hero{padding:34px 0 26px}
+.hero p{margin-top:7px;color:var(--muted)}
+.card{border-radius:18px;background:white;border:1px solid var(--line);padding:26px;box-shadow:0 3px 8px #18383203}
+.stack{display:grid;gap:18px;align-content:start;min-width:0}
+.grid{display:grid;grid-template-columns:1.08fr 1fr;gap:22px;align-items:start}
+.grid>*{min-width:0}
+.btn{background:var(--accent);color:white;border:1px solid transparent;border-radius:10px;padding:11px 20px;justify-content:center;font-weight:600;white-space:nowrap}
+.btn.light{border-color:var(--line);background:white;color:var(--ink)}
+.link{color:var(--accent);font-size:13px}
+.pill,.tag{display:inline-flex;font-size:12px;border-radius:30px;padding:4px 11px;color:var(--accent);background:var(--wash);gap:6px;font-weight:500;white-space:nowrap}
+.pill:before,.dot{content:"";width:7px;height:7px;background:currentColor;border-radius:50%;display:inline-block;flex-shrink:0}
+input[type=checkbox]{accent-color:var(--accent);width:16px;height:16px;flex-shrink:0;margin:0}
+input:not([type=checkbox],[type=file]),textarea,select{background:#fcfdfd;outline:none;padding:11px 13px;border:1px solid var(--line);border-radius:10px;min-width:0}
+textarea{width:100%;resize:vertical;line-height:1.85;display:block}
+textarea:focus,input:focus,select:focus{border-color:var(--accent);box-shadow:0 0 0 3px var(--wash)}
+.field{display:grid;gap:9px}
+.check{font-size:13px}
+.rule{border-top:1px solid var(--line);padding-top:18px}
+footer{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:23px 0 32px;font-size:12px;color:var(--muted)}
+#toast{position:fixed;z-index:99;bottom:28px;left:50%;transform:translateX(-50%);padding:12px 21px;max-width:92%;width:max-content;background:#172f33;color:white;border-radius:12px;box-shadow:0 5px 22px #0002}
+dialog{max-width:min(640px,94vw);width:100%;border:none;padding:27px;border-radius:18px;color:var(--ink);max-height:88vh}
+dialog::backdrop{background:#10242463;backdrop-filter:blur(4px)}
+.close{font-size:22px;font-weight:400;line-height:1;padding:4px}
+details summary{font-weight:600}
+details p{margin-top:10px}
+p,li,h3,textarea,.evidence{overflow-wrap:anywhere}
+@media(max-width:850px){.grid{grid-template-columns:1fr}.hero.between{align-items:flex-start;flex-direction:column;gap:18px}.hero{padding:24px 0}.card{padding:20px}.brand small{display:none}.nav{height:62px}.brand{font-size:18px}h1{font-size:26px}.nav .actions{gap:12px}}
+@media(max-width:480px){.card{padding:16px;border-radius:14px}.wrap{width:93%}.nav .actions a{font-size:12px}.actions{gap:7px}.btn{padding:10px 14px}.hero p{font-size:13px}.card h2{font-size:17px}}

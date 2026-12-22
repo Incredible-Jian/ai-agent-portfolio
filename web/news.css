@@ -1,0 +1,45 @@
+:root{--ink:#202c3c;--paper:#f6f5f1;--line:#e4e3de;--muted:#66717b;--accent:#ad431d;--wash:#ffede4}
+header{background:#182535;border:0}.brand,.nav a,.nav button{color:white}
+.brand small{color:#c3cdd9;border-color:#52606d}
+.nav .actions{gap:25px}.nav button{border-radius:8px;border:1px solid #55606e;padding:7px 13px}.nav button span{margin-left:6px;color:#ff986f}
+.kicker{margin-bottom:8px}
+.signal{width:260px;margin:0 10px}
+#search{padding:18px 22px;gap:15px}
+.query{display:flex;align-items:center;gap:14px;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:15px}
+#question{font-size:18px;font-weight:550;border:none;box-shadow:none;flex:1;padding:8px 0;color:var(--ink);background:white}
+.btn:not(.light){background:#e96331;color:white;min-width:105px}
+#search select,#until,.strategy,.examples button{background:#f6f6f4;font-size:13px}
+#search select,#until{padding:7px 9px;border-radius:8px}
+.strategy{display:flex;border-radius:9px;padding:3px;gap:2px}
+.strategy button{padding:6px 13px;font-size:13px;color:#586470;border-radius:7px;font-weight:500}
+.strategy .active{background:#233144;color:white}
+.filters{flex-wrap:wrap}.date{color:var(--muted);font-size:13px;gap:6px}
+.examples{color:var(--muted);font-size:12px;padding:17px 2px 25px}
+.examples button{padding:5px 12px;border:1px solid var(--line);border-radius:30px;font-size:12px;font-weight:400}
+.examples button:hover{color:var(--accent);background:white}
+.grid{grid-template-columns:1.23fr 1fr}
+#scope{font-size:13px;color:var(--muted);margin-top:-8px}
+#answer{white-space:pre-line;line-height:1.95;font-size:15px;overflow-wrap:anywhere}
+#answer p+p{margin-top:14px}
+#answer b{color:var(--accent);margin-right:8px}
+#evidence{gap:13px}
+.cite{border-left:3px solid #ef946e;padding:2px 0 2px 13px}
+.cite a,#documents a{display:block;font-weight:600;color:var(--ink);overflow-wrap:anywhere}
+.cite a:hover,#documents a:hover{color:var(--accent)}
+.cite details{margin-top:5px}
+.rank{display:grid;grid-template-columns:minmax(0,1fr) 48px 45px 62px;align-items:center;gap:6px;font-size:13px}
+.rank span:not(:first-child){text-align:right;font-family:Consolas,monospace;font-weight:400}
+.rank span:first-child{overflow-wrap:anywhere}
+.head{font-size:12px;color:var(--muted);margin-bottom:-12px}
+#ranking details{border-bottom:1px solid var(--line);padding:13px 0}
+#ranking summary{list-style:none;font-weight:500}
+#ranking summary span:last-child{color:var(--accent)}
+#ranking summary:hover{color:var(--accent)}
+#ranking p{font-size:13px;color:var(--muted)}
+#newDoc{margin-top:16px;gap:10px}
+#documents article{border-top:1px solid var(--line);padding-top:13px}
+#documents p{font-size:13px;color:var(--muted);margin:7px 0}
+#scores table{border-collapse:collapse;width:100%;font-size:13px;margin:15px 0}
+#scores td,#scores th{border-bottom:1px solid var(--line);padding:9px 3px;text-align:left}
+@media(max-width:950px){.grid{grid-template-columns:1fr}.signal{display:none}.query{gap:9px}#question{font-size:16px}.nav .actions{gap:11px}.btn:not(.light){min-width:unset}}
+@media(max-width:520px){.query svg{display:none}.query .btn span{display:none}#search{padding:14px}.query .btn{padding:8px 13px}.rank{grid-template-columns:minmax(0,1fr) 43px 36px 54px;gap:4px;font-size:12px}.nav button{padding:6px 8px}.strategy button{padding:6px 9px}.examples{gap:6px}.examples button{text-align:left}}
